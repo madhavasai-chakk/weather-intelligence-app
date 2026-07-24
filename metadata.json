@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "Business weather intelligence dashboard providing current weather conditions, 7-day forecast, interactive charts, and actionable planning recommendations powered by Open-Meteo APIs.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
